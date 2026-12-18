@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
   <head>
     <meta charset="UTF-8" />
@@ -8,7 +8,29 @@
   </head>
   <body>
     <!-- Розмітку додавай тут за технічним завданням -->
+    <main class="container">
+      <form class="form" autocomplete="off">
+        <input
+          class="form-input"
+          type="text"
+          name="search-text"
+          placeholder="Search images..."
+          required
+        />
+        <button class="form-btn" type="submit">Search</button>
+      </form>
 
+      <ul class="gallery"></ul>
+
+      <div class="load-more-wrap">
+        <button class="btn-load-more is-hidden" type="button">Load more</button>
+      </div>
+
+      <div class="loader" aria-live="polite">
+        <div class="loader-default"></div>
+        <p class="loader-text">Loading images, please wait...</p>
+      </div>
+    </main>
     <script type="module" src="./main.js"></script>
   </body>
 </html>
